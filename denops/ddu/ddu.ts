@@ -266,7 +266,7 @@ export class Ddu {
     // NOTE: If UI is blocked until refresh, user input will break UI.
     await this.uiRedraw(denops, { signal });
 
-    await this.#refreshSources(denops, gatherStates, { signal });
+    await this.#refreshSources(denops, gatherStates, { restoreTree: true, signal });
 
     this.#initialized = true;
   }
